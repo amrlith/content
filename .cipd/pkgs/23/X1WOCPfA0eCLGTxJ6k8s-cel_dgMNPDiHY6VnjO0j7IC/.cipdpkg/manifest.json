@@ -1,0 +1,19 @@
+{
+  "format_version": "1.1",
+  "package_name": "infra/tools/luci/isolate/linux-amd64",
+  "version_file": ".versions/isolate.cipd_version",
+  "actual_install_mode": "copy",
+  "files": [
+    {
+      "name": "isolate",
+      "size": 24530616,
+      "executable": true,
+      "hash": "L_0tX78eNLMIODa6crImAauD0gzFVidydxceTDrPSvMC"
+    },
+    {
+      "name": ".versions/isolate.cipd_version",
+      "size": 125,
+      "hash": "B3g1uM_BQTqQsxMFXfmhTSjvMDwuCxGDcT4HIYbsGuwC"
+    }
+  ]
+}

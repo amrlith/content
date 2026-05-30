@@ -1,0 +1,14 @@
+{
+  "format_version": "1.1",
+  "package_name": "chromium/third_party/updater/chromium_linux64",
+  "install_mode": "copy",
+  "actual_install_mode": "copy",
+  "files": [
+    {
+      "name": "updater_test",
+      "size": 10371928,
+      "executable": true,
+      "hash": "jw1ahzl17tdZqoDdGbpt8KiQsSReWQ7_74DtlqCdWH0C"
+    }
+  ]
+}

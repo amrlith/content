@@ -1,0 +1,19 @@
+{
+  "format_version": "1.1",
+  "package_name": "infra/tools/luci/swarming/linux-amd64",
+  "version_file": ".versions/swarming.cipd_version",
+  "actual_install_mode": "copy",
+  "files": [
+    {
+      "name": "swarming",
+      "size": 27399018,
+      "executable": true,
+      "hash": "MIro3kR3tqnsfDjOa3RIr8HzOnLGkCJ3gApueUc22BcC"
+    },
+    {
+      "name": ".versions/swarming.cipd_version",
+      "size": 126,
+      "hash": "Q031UEKKz3M29U5bv0p5Qa02JI4Ou5RWEDOa6bQtgh0C"
+    }
+  ]
+}
